@@ -1,0 +1,18 @@
+{
+  "name": "lake-paul-game",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "^0.170.0",
+    "postprocessing": "^6.36.0"
+  },
+  "devDependencies": {
+    "vite": "^5.4.0"
+  }
+}

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lake Paul Explorer</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="loading">
+      <div>Building Lake Paul…</div>
+      <div class="bar"><div class="fill" id="progress"></div></div>
+      <div id="status">Loading</div>
+    </div>
+
+    <div id="info">
+      <strong>Lake Paul, Nova Scotia</strong><br />
+      WASD · Shift · Mouse<br />
+      <span id="elev">Elevation: —</span><br />
+      <span id="pos">Pos: —</span>
+    </div>
+
+    <div id="mode">Mode: <strong id="modeName">On Foot</strong> (1/2/3)</div>
+    <div id="hint">1 = Foot · 2 = ATV · 3 = Airplane · Click to lock mouse</div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
